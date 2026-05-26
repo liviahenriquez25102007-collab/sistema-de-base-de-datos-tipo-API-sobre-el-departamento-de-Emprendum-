@@ -1,0 +1,39 @@
+<!-- esta inspirado en un simulacion a la base datos de los integrantes de el departamento de EMPRENDUM -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directorio de Usuarios - EMPRENDUM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="main-header">
+            <div class="logo-area">
+                <h1>EMPRENDUM</h1>
+                <p class="subtitle">Conexión de Datos en Tiempo Real</p>
+            </div>
+            <button id="btnCargar" class="btn-primary">Cargar Directorio</button>
+        </header>
+
+        <div id="loader" class="loader-hidden">
+            <div class="spinner"></div>
+            <p>Consultando base de datos remota...</p>
+        </div>
+
+        <main id="gridUsuarios" class="users-grid">
+            <div class="welcome-message">
+                <p>Presiona el botón superior para sincronizar y renderizar los registros de la API.</p>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2026 EMPRENDUM | Gestión Asíncrona de Información</p>
+        </footer>
+    </div>
+<link rel="stylesheet" href="s.css">
+    <script src="app.js"></script>
+</body>
+</html>
